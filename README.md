@@ -141,6 +141,19 @@ Visit `http://localhost:8000` in your browser.
 
 ---
 
+## Routes
+
+| Method | URI | Name | Description |
+|--------|-----|------|-------------|
+| GET | `/` | - | Home page |
+| GET | `/products` | `read_products` | List all products |
+| GET | `/products/create` | `create_product` | Show create form |
+| POST | `/products/store` | `store_product` | Create a new product |
+| PUT | `/products/{product}` | `update_product` | Update an existing product |
+| DELETE | `/products/{product}` | `destroy_product` | Delete a product |
+
+---
+
 ## Built With
 
 - [Laravel 12](https://laravel.com/)

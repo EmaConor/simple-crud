@@ -141,6 +141,19 @@ Visita `http://localhost:8000` en tu navegador.
 
 ---
 
+## Rutas
+
+| Metodo | URI | Nombre | Descripcion |
+|--------|-----|--------|-------------|
+| GET | `/` | - | Pagina de inicio |
+| GET | `/products` | `read_products` | Listar todos los productos |
+| GET | `/products/create` | `create_product` | Mostrar formulario de creacion |
+| POST | `/products/store` | `store_product` | Crear un nuevo producto |
+| PUT | `/products/{product}` | `update_product` | Actualizar un producto existente |
+| DELETE | `/products/{product}` | `destroy_product` | Eliminar un producto |
+
+---
+
 ## Construido Con
 
 - [Laravel 12](https://laravel.com/)
